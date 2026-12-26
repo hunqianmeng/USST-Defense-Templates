@@ -1,0 +1,4 @@
+interface:
+  display_name: "上理工 PPT"
+  short_description: "按主题从 50 套上海理工大学模板选款，输出可编辑的 PowerPoint 汇报"
+  default_prompt: "用 $usst-defense 按我提供的主题或材料，选一套上理工模板，制作可编辑的 PPTX。"

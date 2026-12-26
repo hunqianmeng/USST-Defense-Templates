@@ -1,0 +1,1356 @@
+{
+  "version": "1.0.0",
+  "language": "zh-CN",
+  "aspect_ratio": "16:9",
+  "templates": [
+    {
+      "id": "01",
+      "name": "湛恩红金",
+      "slug": "LibraryRed",
+      "file": "01-LibraryRed.pptx",
+      "tags": [
+        "正式答辩",
+        "调研分析",
+        "红金",
+        "学位论文"
+      ],
+      "design": "线稿取材于湛恩纪念图书馆的建筑外观，细部有简化。",
+      "colors": [
+        "#B81B30",
+        "#231C1E",
+        "#343940",
+        "#5B626B",
+        "#C6C9CC",
+        "#405E73",
+        "#F8EFE9",
+        "#831D2D",
+        "#DCB071"
+      ],
+      "preview": "preview/01-LibraryRed.pdf",
+      "cover": "preview/01-LibraryRed.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/01-LibraryRed.pptx"
+    },
+    {
+      "id": "02",
+      "name": "思晏花窗",
+      "slug": "Rose",
+      "file": "02-Rose.pptx",
+      "tags": [
+        "组会周报",
+        "设计汇报",
+        "工程设计"
+      ],
+      "design": "图案取意思晏堂早期设计图稿中的圆窗和尖拱，花窗纹样为原创。",
+      "colors": [
+        "#154A92",
+        "#102A4C",
+        "#213955",
+        "#465E76",
+        "#97BEDF",
+        "#D26029",
+        "#EAF4FE",
+        "#0C2856",
+        "#70DCFF"
+      ],
+      "preview": "preview/02-Rose.pdf",
+      "cover": "preview/02-Rose.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/02-Rose.pptx"
+    },
+    {
+      "id": "03",
+      "name": "复兴钟声",
+      "slug": "Bell",
+      "file": "03-Bell.pptx",
+      "tags": [
+        "项目路演",
+        "课程展示",
+        "校园活动",
+        "设计汇报",
+        "大创立项"
+      ],
+      "design": "钟楼绘图取材于复兴路校区百年建筑的塔钟与瓦屋面，简化了立面细部。",
+      "colors": [
+        "#A43E27",
+        "#2F332C",
+        "#393C34",
+        "#66564E",
+        "#CEB8A0",
+        "#136864",
+        "#FBF0D9",
+        "#81331F",
+        "#EDAF52"
+      ],
+      "preview": "preview/03-Bell.pdf",
+      "cover": "preview/03-Bell.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/03-Bell.pptx"
+    },
+    {
+      "id": "04",
+      "name": "新馆青阶",
+      "slug": "Library",
+      "file": "04-Library.pptx",
+      "tags": [
+        "项目路演",
+        "组会周报",
+        "设计汇报",
+        "调研分析",
+        "空间调研"
+      ],
+      "design": "建筑几何依据军工路 1100 号图书馆及行政综合楼早期效果图绘制，色彩和立面经过概括。",
+      "colors": [
+        "#006858",
+        "#0A3D36",
+        "#223F3C",
+        "#4E6863",
+        "#9DC8C0",
+        "#BA5021",
+        "#E4F6EF",
+        "#005045",
+        "#BAE5A8"
+      ],
+      "preview": "preview/04-Library.pdf",
+      "cover": "preview/04-Library.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/04-Library.pptx"
+    },
+    {
+      "id": "05",
+      "name": "衍射光谱",
+      "slug": "Optics",
+      "file": "05-Optics.pptx",
+      "tags": [
+        "组会周报",
+        "课程展示",
+        "物理实验"
+      ],
+      "design": "视觉题材来自学校衍射光学器件研究，光束为示意构图。计算页采用正入射光栅的简化模型。",
+      "colors": [
+        "#5B3EAD",
+        "#1E1940",
+        "#342D53",
+        "#58536D",
+        "#B9ACD6",
+        "#CB4D24",
+        "#F0ECFC",
+        "#191436",
+        "#FF9764"
+      ],
+      "preview": "preview/05-Optics.pdf",
+      "cover": "preview/05-Optics.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/05-Optics.pptx"
+    },
+    {
+      "id": "06",
+      "name": "叶轮流场",
+      "slug": "Rotor",
+      "file": "06-Rotor.pptx",
+      "tags": [
+        "项目路演",
+        "课程展示",
+        "能源动力"
+      ],
+      "design": "图形取材于学校叶轮机械流动与噪声控制研究方向。封面是十二叶轮示意图。",
+      "colors": [
+        "#B83D09",
+        "#251E1A",
+        "#3F3938",
+        "#665E58",
+        "#D7B7A7",
+        "#136680",
+        "#FFF0E4",
+        "#252B35",
+        "#FF6825"
+      ],
+      "preview": "preview/06-Rotor.pdf",
+      "cover": "preview/06-Rotor.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/06-Rotor.pptx"
+    },
+    {
+      "id": "07",
+      "name": "精工啮合",
+      "slug": "Gears",
+      "file": "07-Gears.pptx",
+      "tags": [
+        "项目路演",
+        "组会周报",
+        "设计汇报",
+        "机械设计"
+      ],
+      "design": "以学校机械工程学科为背景。封面齿形为一对渐开线直齿轮的构成示意，齿数见设计计算页。",
+      "colors": [
+        "#14568A",
+        "#163144",
+        "#2C414D",
+        "#446174",
+        "#AAC0D1",
+        "#B4412D",
+        "#EBF3F8",
+        "#173C57",
+        "#1478BD"
+      ],
+      "preview": "preview/07-Gears.pdf",
+      "cover": "preview/07-Gears.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/07-Gears.pptx"
+    },
+    {
+      "id": "08",
+      "name": "滨江换乘",
+      "slug": "Transit",
+      "file": "08-Transit.pptx",
+      "tags": [
+        "组会周报",
+        "课程展示",
+        "校园活动",
+        "调研分析",
+        "交通分析"
+      ],
+      "design": "路线图以军工路校园、复兴岛运河和周边轨道交通为灵感，线路与站点为抽象示意，不提供导航。",
+      "colors": [
+        "#1D53B7",
+        "#122E4D",
+        "#273F59",
+        "#526079",
+        "#A5BFDA",
+        "#D2452C",
+        "#E8F3F8",
+        "#123579",
+        "#FF5A3F"
+      ],
+      "preview": "preview/08-Transit.pdf",
+      "cover": "preview/08-Transit.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/08-Transit.pptx"
+    },
+    {
+      "id": "09",
+      "name": "四色书页",
+      "slug": "Print",
+      "file": "09-Print.pptx",
+      "tags": [
+        "项目路演",
+        "设计汇报",
+        "出版设计"
+      ],
+      "design": "取材于学校出版及印刷教育。封面采用套印、裁切标记和书籍折页的图形语言，色彩以屏幕显示为准。",
+      "colors": [
+        "#A01058",
+        "#201F28",
+        "#383440",
+        "#635468",
+        "#CEB8C9",
+        "#007390",
+        "#FBEAF1",
+        "#271C2F",
+        "#EE2874"
+      ],
+      "preview": "preview/09-Print.pdf",
+      "cover": "preview/09-Print.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/09-Print.pptx"
+    },
+    {
+      "id": "10",
+      "name": "银杏物候",
+      "slug": "Ginkgo",
+      "file": "10-Ginkgo.pptx",
+      "tags": [
+        "课程展示",
+        "校园活动",
+        "调研分析",
+        "校园观察"
+      ],
+      "design": "取材于学校 2026 年 12 月发布的金秋校园图文，扇形叶轮廓和分叉叶脉为原创绘制。",
+      "colors": [
+        "#236249",
+        "#193E35",
+        "#32463B",
+        "#52665A",
+        "#A7C8AB",
+        "#B67B05",
+        "#EEF5E7",
+        "#113D34",
+        "#F3C54E"
+      ],
+      "preview": "preview/10-Ginkgo.pdf",
+      "cover": "preview/10-Ginkgo.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/10-Ginkgo.pptx"
+    },
+    {
+      "id": "11",
+      "name": "思裴藏蓝",
+      "slug": "Gables",
+      "file": "11-Gables.pptx",
+      "tags": [
+        "正式答辩",
+        "组会周报",
+        "学位论文"
+      ],
+      "design": "下方建筑借鉴思裴堂旧影中的三座山墙、拱窗和入口石栏。线稿按封面比例重构。",
+      "colors": [
+        "#1B4874",
+        "#15314E",
+        "#2C4259",
+        "#496378",
+        "#B3CBD9",
+        "#AA5914",
+        "#EBF2F7",
+        "#102F51",
+        "#E9BF84"
+      ],
+      "preview": "preview/11-Gables.pdf",
+      "cover": "preview/11-Gables.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/11-Gables.pptx"
+    },
+    {
+      "id": "12",
+      "name": "思魏丹墨",
+      "slug": "Hall",
+      "file": "12-Hall.pptx",
+      "tags": [
+        "正式答辩",
+        "课程展示",
+        "建筑声学"
+      ],
+      "design": "参考大礼堂与思魏堂的尖顶、连体砖墙和高窗绘制。建筑线稿作正面展开处理，体量是示意。",
+      "colors": [
+        "#85352F",
+        "#452623",
+        "#49312D",
+        "#705954",
+        "#DFB9A7",
+        "#184C58",
+        "#FAEEE6",
+        "#6E2C2C",
+        "#E6BE81"
+      ],
+      "preview": "preview/12-Hall.pdf",
+      "cover": "preview/12-Hall.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/12-Hall.pptx"
+    },
+    {
+      "id": "13",
+      "name": "水塔晴空",
+      "slug": "Tower",
+      "file": "13-Tower.pptx",
+      "tags": [
+        "项目路演",
+        "课程展示",
+        "校园活动",
+        "流体力学"
+      ],
+      "design": "原型为体育馆西侧水塔。保留红色清水砖、五层塔体和顶部垛口，未采用真实建筑尺寸。",
+      "colors": [
+        "#13617B",
+        "#0D3345",
+        "#253F50",
+        "#496570",
+        "#9EC9D3",
+        "#BC431F",
+        "#DCF1F5",
+        "#15374D",
+        "#F28E56"
+      ],
+      "preview": "preview/13-Tower.pdf",
+      "cover": "preview/13-Tower.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/13-Tower.pptx"
+    },
+    {
+      "id": "14",
+      "name": "馆前松影",
+      "slug": "Gym",
+      "file": "14-Gym.pptx",
+      "tags": [
+        "课程展示",
+        "校园活动",
+        "设计汇报",
+        "调研分析",
+        "建筑环境"
+      ],
+      "design": "封面取材于沪江大学体育馆的历史图稿，大山墙、连续高窗和屋面采用色块概括。前景树木为风景构图。",
+      "colors": [
+        "#335D4A",
+        "#233C32",
+        "#39473E",
+        "#606C60",
+        "#BFCEAA",
+        "#B84E29",
+        "#F4F5E4",
+        "#1C483D",
+        "#E8B454"
+      ],
+      "preview": "preview/14-Gym.pdf",
+      "cover": "preview/14-Gym.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/14-Gym.pptx"
+    },
+    {
+      "id": "15",
+      "name": "海棠春序",
+      "slug": "Blossom",
+      "file": "15-Blossom.pptx",
+      "tags": [
+        "课程展示",
+        "校园活动",
+        "调研分析",
+        "观察方法"
+      ],
+      "design": "题材来自沪江学院记录的校园春花。海棠花瓣、枝梢和叶脉由曲线绘制，非植物鉴定图谱。",
+      "colors": [
+        "#862647",
+        "#441D2D",
+        "#503140",
+        "#765563",
+        "#D8B3BE",
+        "#116054",
+        "#FCEEF1",
+        "#581A34",
+        "#FFBBA9"
+      ],
+      "preview": "preview/15-Blossom.pdf",
+      "cover": "preview/15-Blossom.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/15-Blossom.pptx"
+    },
+    {
+      "id": "16",
+      "name": "思晏绛红",
+      "slug": "Yates",
+      "file": "16-Yates.pptx",
+      "tags": [
+        "正式答辩",
+        "组会周报",
+        "调研分析",
+        "教学研究"
+      ],
+      "design": "取材于1908年落成的思晏堂，依早期影像概括南立面拱窗、石柱和山尖。",
+      "colors": [
+        "#8E1831",
+        "#3A1723",
+        "#462935",
+        "#644658",
+        "#DEBCC3",
+        "#276775",
+        "#FAF0EF",
+        "#71182F",
+        "#F7C884"
+      ],
+      "preview": "preview/16-Yates.pdf",
+      "cover": "preview/16-Yates.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/16-Yates.pptx"
+    },
+    {
+      "id": "17",
+      "name": "格致青笺",
+      "slug": "Science",
+      "file": "17-Science.pptx",
+      "tags": [
+        "正式答辩",
+        "组会周报",
+        "测量实验"
+      ],
+      "design": "图形采用1922年科学馆即格致堂的坡屋顶、两端山墙和老虎窗。档案记载1965年大修改成平顶。",
+      "colors": [
+        "#1E5767",
+        "#193945",
+        "#2B4652",
+        "#526469",
+        "#AFCDC7",
+        "#A44136",
+        "#E5F1EB",
+        "#143642",
+        "#C1864E"
+      ],
+      "preview": "preview/17-Science.pdf",
+      "cover": "preview/17-Science.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/17-Science.pptx"
+    },
+    {
+      "id": "18",
+      "name": "环廊灯影",
+      "slug": "Arcade",
+      "file": "18-Arcade.pptx",
+      "tags": [
+        "校园活动",
+        "设计汇报",
+        "景观设计"
+      ],
+      "design": "取材于军工路校区综合楼内庭院的二层拱窗与底层环廊。夜景与柱距为示意。",
+      "colors": [
+        "#78461F",
+        "#2B2622",
+        "#3F3C37",
+        "#645C50",
+        "#DECCAA",
+        "#0D6074",
+        "#FAF2DC",
+        "#102B39",
+        "#FFCD79"
+      ],
+      "preview": "preview/18-Arcade.pdf",
+      "cover": "preview/18-Arcade.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/18-Arcade.pptx"
+    },
+    {
+      "id": "19",
+      "name": "光电棱光",
+      "slug": "Photon",
+      "file": "19-Photon.pptx",
+      "tags": [
+        "项目路演",
+        "组会周报",
+        "设计汇报",
+        "光学工程"
+      ],
+      "design": "封面参考光电学院发布的光电大楼影像，描绘低视角下红砖竖柱与转角白色拱窗。",
+      "colors": [
+        "#086481",
+        "#112D46",
+        "#254056",
+        "#476577",
+        "#A0C8D6",
+        "#C04B23",
+        "#E1F2F4",
+        "#123C56",
+        "#FFD089"
+      ],
+      "preview": "preview/19-Photon.pdf",
+      "cover": "preview/19-Photon.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/19-Photon.pptx"
+    },
+    {
+      "id": "20",
+      "name": "书院晨光",
+      "slug": "Stacks",
+      "file": "20-Stacks.pptx",
+      "tags": [
+        "组会周报",
+        "课程展示",
+        "设计汇报",
+        "调研分析",
+        "信息管理"
+      ],
+      "design": "参考军工路516号校区图文信息中心外观，以主立面、塔冠和带圆窗的附楼概括建筑。",
+      "colors": [
+        "#9F3C29",
+        "#243846",
+        "#374554",
+        "#576474",
+        "#C5C6B1",
+        "#246967",
+        "#FBEFDD",
+        "#163345",
+        "#FDB676"
+      ],
+      "preview": "preview/20-Stacks.pdf",
+      "cover": "preview/20-Stacks.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/20-Stacks.pptx"
+    },
+    {
+      "id": "21",
+      "name": "军工路霞光",
+      "slug": "Thermal",
+      "file": "21-Thermal.pptx",
+      "tags": [
+        "项目路演",
+        "传热学"
+      ],
+      "design": "取材于军工路480号校门。校柱采用校长办公室发布的校徽与中文校名竖式组合，保留原有比例。",
+      "colors": [
+        "#A3382D",
+        "#381D2A",
+        "#492F35",
+        "#6F5254",
+        "#DEBBB2",
+        "#225979",
+        "#FDF0E6",
+        "#341B2D",
+        "#FFC774"
+      ],
+      "preview": "preview/21-Thermal.pdf",
+      "cover": "preview/21-Thermal.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/21-Thermal.pptx"
+    },
+    {
+      "id": "22",
+      "name": "沪江园夜读",
+      "slug": "Rings",
+      "file": "22-Rings.pptx",
+      "tags": [
+        "课程展示",
+        "校园活动",
+        "大学物理"
+      ],
+      "design": "图形依据校友会收录的沪江国际文化交流村建筑，提取坡屋顶、砖砌山墙和木窗。",
+      "colors": [
+        "#245E86",
+        "#162D46",
+        "#24465C",
+        "#496679",
+        "#AFD2DF",
+        "#AD5C1D",
+        "#E9F4FA",
+        "#102B47",
+        "#8AE5DC"
+      ],
+      "preview": "preview/22-Rings.pdf",
+      "cover": "preview/22-Rings.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/22-Rings.pptx"
+    },
+    {
+      "id": "23",
+      "name": "水杉映楼",
+      "slug": "Redwood",
+      "file": "23-Redwood.pptx",
+      "tags": [
+        "课程展示",
+        "校园活动",
+        "调研分析",
+        "生态统计"
+      ],
+      "design": "取材于校园水杉和思裴堂历史山墙。树木和建筑为重组景观，位置并非实景。",
+      "colors": [
+        "#9F3F22",
+        "#442C1E",
+        "#473E31",
+        "#695747",
+        "#D9C3AA",
+        "#236250",
+        "#F9EFD9",
+        "#692E20",
+        "#F3BD62"
+      ],
+      "preview": "preview/23-Redwood.pdf",
+      "cover": "preview/23-Redwood.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/23-Redwood.pptx"
+    },
+    {
+      "id": "24",
+      "name": "浦江学府",
+      "slug": "Waves",
+      "file": "24-Waves.pptx",
+      "tags": [
+        "组会周报",
+        "课程展示",
+        "校园活动",
+        "波动分析"
+      ],
+      "design": "结合校园档案，将思裴堂、图文信息中心和水塔组织成水岸剪影。空间关系为艺术构图。",
+      "colors": [
+        "#185588",
+        "#142E4E",
+        "#2B415C",
+        "#4A6876",
+        "#A3C4C9",
+        "#B24B1F",
+        "#E1F0F0",
+        "#153968",
+        "#F7A655"
+      ],
+      "preview": "preview/24-Waves.pdf",
+      "cover": "preview/24-Waves.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/24-Waves.pptx"
+    },
+    {
+      "id": "25",
+      "name": "沪江旧影",
+      "slug": "Binding",
+      "file": "25-Binding.pptx",
+      "tags": [
+        "课程展示",
+        "校园活动",
+        "设计汇报",
+        "编辑出版"
+      ],
+      "design": "书衣采用原创题签“沪江旧影”、湛恩纪念图书馆立面意象与八字校训。书名为概念设计，无对应的实际出版物。",
+      "colors": [
+        "#293F72",
+        "#20273D",
+        "#33394A",
+        "#515C75",
+        "#BDC4CC",
+        "#A13E2F",
+        "#EAEFF6",
+        "#1D315D",
+        "#D8AE6D"
+      ],
+      "preview": "preview/25-Binding.pdf",
+      "cover": "preview/25-Binding.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/25-Binding.pptx"
+    },
+    {
+      "id": "26",
+      "name": "思晏红金",
+      "slug": "YatesRed",
+      "file": "26-YatesRed.pptx",
+      "tags": [
+        "正式答辩",
+        "设计汇报",
+        "调研分析",
+        "红金",
+        "长题名答辩"
+      ],
+      "design": "取材于1908年落成的思晏堂，依早期影像概括南立面拱窗、石柱和山尖。",
+      "colors": [
+        "#B81B30",
+        "#241C22",
+        "#38353B",
+        "#585960",
+        "#CAB6A7",
+        "#355B6E",
+        "#FCF0ED",
+        "#851E29",
+        "#F8C98A"
+      ],
+      "preview": "preview/26-YatesRed.pdf",
+      "cover": "preview/26-YatesRed.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/26-YatesRed.pptx"
+    },
+    {
+      "id": "27",
+      "name": "格致红金",
+      "slug": "ScienceRed",
+      "file": "27-ScienceRed.pptx",
+      "tags": [
+        "正式答辩",
+        "课程展示",
+        "红金",
+        "数学推导"
+      ],
+      "design": "图形采用1922年科学馆即格致堂的坡屋顶、两端山墙和老虎窗。档案记载1965年大修改成平顶。",
+      "colors": [
+        "#B81B30",
+        "#241C22",
+        "#38353B",
+        "#585960",
+        "#CAB6A7",
+        "#355B6E",
+        "#FCF0ED",
+        "#851E29",
+        "#F8C98A"
+      ],
+      "preview": "preview/27-ScienceRed.pdf",
+      "cover": "preview/27-ScienceRed.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/27-ScienceRed.pptx"
+    },
+    {
+      "id": "28",
+      "name": "礼堂红金",
+      "slug": "HallRed",
+      "file": "28-HallRed.pptx",
+      "tags": [
+        "正式答辩",
+        "课程展示",
+        "红金",
+        "实验对照"
+      ],
+      "design": "参考大礼堂与思魏堂的尖顶、连体砖墙和高窗绘制。建筑线稿作正面展开处理，体量是示意。",
+      "colors": [
+        "#B81B30",
+        "#241C22",
+        "#38353B",
+        "#585960",
+        "#CAB6A7",
+        "#355B6E",
+        "#FCF0ED",
+        "#851E29",
+        "#F8C98A"
+      ],
+      "preview": "preview/28-HallRed.pdf",
+      "cover": "preview/28-HallRed.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/28-HallRed.pptx"
+    },
+    {
+      "id": "29",
+      "name": "图文红金",
+      "slug": "InformationRed",
+      "file": "29-InformationRed.pptx",
+      "tags": [
+        "正式答辩",
+        "组会周报",
+        "调研分析",
+        "红金",
+        "统计分析"
+      ],
+      "design": "参考军工路516号校区图文信息中心外观，以主立面、塔冠和带圆窗的附楼概括建筑。",
+      "colors": [
+        "#B81B30",
+        "#241C22",
+        "#38353B",
+        "#585960",
+        "#CAB6A7",
+        "#355B6E",
+        "#FCF0ED",
+        "#851E29",
+        "#F8C98A"
+      ],
+      "preview": "preview/29-InformationRed.pdf",
+      "cover": "preview/29-InformationRed.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/29-InformationRed.pptx"
+    },
+    {
+      "id": "30",
+      "name": "综合楼红金",
+      "slug": "ArcadeRed",
+      "file": "30-ArcadeRed.pptx",
+      "tags": [
+        "正式答辩",
+        "校园活动",
+        "设计汇报",
+        "调研分析",
+        "红金",
+        "研究成果"
+      ],
+      "design": "取材于军工路校区综合楼内庭院的二层拱窗与底层环廊。夜景与柱距为示意。",
+      "colors": [
+        "#B81B30",
+        "#241C22",
+        "#38353B",
+        "#585960",
+        "#CAB6A7",
+        "#355B6E",
+        "#FCF0ED",
+        "#851E29",
+        "#F8C98A"
+      ],
+      "preview": "preview/30-ArcadeRed.pdf",
+      "cover": "preview/30-ArcadeRed.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/30-ArcadeRed.pptx"
+    },
+    {
+      "id": "31",
+      "name": "怀德绀青",
+      "slug": "HuaiDe",
+      "file": "31-HuaiDe.pptx",
+      "tags": [
+        "正式答辩",
+        "组会周报",
+        "调研分析",
+        "问卷研究"
+      ],
+      "design": "用学院蓝和暖金线描重绘怀德堂的山墙、成组长窗与入口凸窗。调查为独立的教学示例。",
+      "colors": [
+        "#264B71",
+        "#132E4C",
+        "#263A50",
+        "#495D75",
+        "#99ADC1",
+        "#9C5037",
+        "#EAF0F5",
+        "#132E4C",
+        "#E4C18B"
+      ],
+      "preview": "preview/31-HuaiDe.pdf",
+      "cover": "preview/31-HuaiDe.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/31-HuaiDe.pptx"
+    },
+    {
+      "id": "32",
+      "name": "音乐堂回响",
+      "slug": "MusicHall",
+      "file": "32-MusicHall.pptx",
+      "tags": [
+        "课程展示",
+        "校园活动",
+        "设计汇报",
+        "声学实验"
+      ],
+      "design": "从音乐堂的南立面取两侧楼梯、尖顶与成组窗棂，配以两端开口管内的驻波示意。",
+      "colors": [
+        "#096B68",
+        "#153F39",
+        "#284843",
+        "#47625F",
+        "#ABCAC0",
+        "#C65C33",
+        "#E5F5EF",
+        "#084742",
+        "#F9CF78"
+      ],
+      "preview": "preview/32-MusicHall.pdf",
+      "cover": "preview/32-MusicHall.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/32-MusicHall.pptx"
+    },
+    {
+      "id": "33",
+      "name": "思福晴窗",
+      "slug": "SiFu",
+      "file": "33-SiFu.pptx",
+      "tags": [
+        "课程展示",
+        "校园活动",
+        "设计汇报",
+        "建筑设计"
+      ],
+      "design": "以思福堂的双山墙、白色窗套和红砖为主景，表现庭园晴日。非实测立面。",
+      "colors": [
+        "#9B3929",
+        "#31271F",
+        "#453C33",
+        "#61594F",
+        "#D6B6A7",
+        "#15695C",
+        "#FBF0E2",
+        "#783029",
+        "#F6B853"
+      ],
+      "preview": "preview/33-SiFu.pdf",
+      "cover": "preview/33-SiFu.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/33-SiFu.pptx"
+    },
+    {
+      "id": "34",
+      "name": "密氏门影",
+      "slug": "MillGate",
+      "file": "34-MillGate.pptx",
+      "tags": [
+        "项目路演",
+        "校园活动",
+        "设计汇报",
+        "调研分析",
+        "标识设计"
+      ],
+      "design": "以密氏校门的分段门柱和球形柱头为主体，取门内林荫道形成透视层次。",
+      "colors": [
+        "#743043",
+        "#382435",
+        "#483441",
+        "#62565D",
+        "#C8AAB5",
+        "#B87225",
+        "#FBEFF4",
+        "#48172A",
+        "#F0CE90"
+      ],
+      "preview": "preview/34-MillGate.pdf",
+      "cover": "preview/34-MillGate.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/34-MillGate.pptx"
+    },
+    {
+      "id": "35",
+      "name": "思孟翠柏",
+      "slug": "SiMeng",
+      "file": "35-SiMeng.pptx",
+      "tags": [
+        "课程展示",
+        "校园活动",
+        "调研分析",
+        "校园测绘"
+      ],
+      "design": "思孟堂的凸窗、门拱和成对乔木形成正立面构图，树高为独立算例。",
+      "colors": [
+        "#1B6651",
+        "#123E35",
+        "#254438",
+        "#485F53",
+        "#A1C2AC",
+        "#A53E28",
+        "#ECFAEF",
+        "#143D34",
+        "#EDC980"
+      ],
+      "preview": "preview/35-SiMeng.pdf",
+      "cover": "preview/35-SiMeng.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/35-SiMeng.pptx"
+    },
+    {
+      "id": "36",
+      "name": "复兴雪霁",
+      "slug": "WinterHall",
+      "file": "36-WinterHall.pptx",
+      "tags": [
+        "组会周报",
+        "课程展示",
+        "校园活动",
+        "设计汇报",
+        "空间规划"
+      ],
+      "design": "取材自复兴路校区工科讲堂。圆弧形老虎窗和主入口柱廊与雪景松枝为重新绘制的校园意象。",
+      "colors": [
+        "#206085",
+        "#102E47",
+        "#1E3F56",
+        "#45647A",
+        "#9EC5DC",
+        "#AC4C37",
+        "#EBF6FA",
+        "#10324F",
+        "#F5D094"
+      ],
+      "preview": "preview/36-WinterHall.pdf",
+      "cover": "preview/36-WinterHall.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/36-WinterHall.pptx"
+    },
+    {
+      "id": "37",
+      "name": "思雷拱廊",
+      "slug": "SiLei",
+      "file": "37-SiLei.pptx",
+      "tags": [
+        "校园活动",
+        "设计汇报",
+        "室内设计"
+      ],
+      "design": "根据思雷堂档案中有关室内尖券拱的描述，设计层叠拱廊与晨光透视。平面数据为假设。",
+      "colors": [
+        "#923C2C",
+        "#442725",
+        "#533731",
+        "#6C5149",
+        "#D7B6A6",
+        "#027874",
+        "#F9ECE2",
+        "#552A23",
+        "#F9D994"
+      ],
+      "preview": "preview/37-SiLei.pdf",
+      "cover": "preview/37-SiLei.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/37-SiLei.pptx"
+    },
+    {
+      "id": "38",
+      "name": "思伊纹章",
+      "slug": "SiYi",
+      "file": "38-SiYi.pptx",
+      "tags": [
+        "课程展示",
+        "校园活动",
+        "设计汇报",
+        "建筑史"
+      ],
+      "design": "从思伊堂凸窗下部的几何装饰提取拱券、盾面和叶饰，重新组合为书籍扉页式纹样。",
+      "colors": [
+        "#6C344A",
+        "#352337",
+        "#413440",
+        "#624C5D",
+        "#C5A9B4",
+        "#B56C25",
+        "#F8EFF2",
+        "#372438",
+        "#F9D397"
+      ],
+      "preview": "preview/38-SiYi.pdf",
+      "cover": "preview/38-SiYi.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/38-SiYi.pptx"
+    },
+    {
+      "id": "39",
+      "name": "东堂墨线",
+      "slug": "EastHall",
+      "file": "39-EastHall.pptx",
+      "tags": [
+        "组会周报",
+        "课程展示",
+        "设计汇报",
+        "工程制图"
+      ],
+      "design": "按东堂历史图稿的檐口、老虎窗与山墙绘制轴测图，配制图基准线。",
+      "colors": [
+        "#155F7F",
+        "#0A3A51",
+        "#243E4E",
+        "#466072",
+        "#ACBECA",
+        "#BE5126",
+        "#EBFAFF",
+        "#0A3B57",
+        "#F5B872"
+      ],
+      "preview": "preview/39-EastHall.pdf",
+      "cover": "preview/39-EastHall.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/39-EastHall.pptx"
+    },
+    {
+      "id": "40",
+      "name": "膳堂午光",
+      "slug": "DiningHall",
+      "file": "40-DiningHall.pptx",
+      "tags": [
+        "校园活动",
+        "设计汇报",
+        "调研分析",
+        "运营管理"
+      ],
+      "design": "取材于大学膳堂照片中的水平檐口、连续窗与树荫，复原为午间光线下的建筑构图。",
+      "colors": [
+        "#994428",
+        "#272D32",
+        "#393F43",
+        "#545D65",
+        "#DFBBAB",
+        "#2A6F69",
+        "#FCEEE0",
+        "#622E21",
+        "#E9BD45"
+      ],
+      "preview": "preview/40-DiningHall.pdf",
+      "cover": "preview/40-DiningHall.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/40-DiningHall.pptx"
+    },
+    {
+      "id": "41",
+      "name": "太赫兹波阵",
+      "slug": "Terahertz",
+      "file": "41-Terahertz.pptx",
+      "tags": [
+        "项目路演",
+        "组会周报",
+        "光电工程"
+      ],
+      "design": "以学校太赫兹研究方向为背景，用相位变化的彩色网格表示波前。构图不代表实验输出。",
+      "colors": [
+        "#4A3AA0",
+        "#1D214A",
+        "#303459",
+        "#565B76",
+        "#A5ABDA",
+        "#04827E",
+        "#EEEEFD",
+        "#151939",
+        "#6EF2E0"
+      ],
+      "preview": "preview/41-Terahertz.pdf",
+      "cover": "preview/41-Terahertz.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/41-Terahertz.pptx"
+    },
+    {
+      "id": "42",
+      "name": "冷热流道",
+      "slug": "HeatExchange",
+      "file": "42-HeatExchange.pptx",
+      "tags": [
+        "项目路演",
+        "组会周报",
+        "能源动力"
+      ],
+      "design": "从上理工的能源与动力工程研究中选取换热主题，绘制冷热流道分层结构。图形为概念示意。",
+      "colors": [
+        "#00597A",
+        "#003B53",
+        "#1B3C4B",
+        "#466576",
+        "#9CBACA",
+        "#CE4F24",
+        "#EBF5FA",
+        "#003E51",
+        "#FFC582"
+      ],
+      "preview": "preview/42-HeatExchange.pdf",
+      "cover": "preview/42-HeatExchange.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/42-HeatExchange.pptx"
+    },
+    {
+      "id": "43",
+      "name": "活字方寸",
+      "slug": "MoveableType",
+      "file": "43-MoveableType.pptx",
+      "tags": [
+        "课程展示",
+        "校园活动",
+        "设计汇报",
+        "编辑出版"
+      ],
+      "design": "以出版印刷学科与校训为线索，将八字校训排成组合字模，保留校名横式标识的比例。",
+      "colors": [
+        "#903129",
+        "#36221F",
+        "#48322D",
+        "#69534E",
+        "#D5ABA6",
+        "#0A6865",
+        "#FCF0ED",
+        "#362525",
+        "#F0B856"
+      ],
+      "preview": "preview/43-MoveableType.pdf",
+      "cover": "preview/43-MoveableType.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/43-MoveableType.pptx"
+    },
+    {
+      "id": "44",
+      "name": "玉兰映红楼",
+      "slug": "Magnolia",
+      "file": "44-Magnolia.pptx",
+      "tags": [
+        "课程展示",
+        "校园活动",
+        "调研分析",
+        "园林观察"
+      ],
+      "design": "依据学校春季图文中的玉兰与红砖建筑，以弧线重绘花瓣和枝干。",
+      "colors": [
+        "#8E3A50",
+        "#3B2C3C",
+        "#4B3842",
+        "#6E5161",
+        "#D7B9C0",
+        "#1A7263",
+        "#F9ECEF",
+        "#592638",
+        "#FACBAA"
+      ],
+      "preview": "preview/44-Magnolia.pdf",
+      "cover": "preview/44-Magnolia.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/44-Magnolia.pptx"
+    },
+    {
+      "id": "45",
+      "name": "沪江赛道",
+      "slug": "Track",
+      "file": "45-Track.pptx",
+      "tags": [
+        "项目路演",
+        "课程展示",
+        "校园活动",
+        "体育与数学"
+      ],
+      "design": "从学校田径运动会引入测量问题。用弧形跑道和红楼轮廓构成校运动场意象。",
+      "colors": [
+        "#B13B22",
+        "#192F48",
+        "#2A3F4F",
+        "#4B6373",
+        "#CDA794",
+        "#126663",
+        "#FCEEE8",
+        "#142F48",
+        "#F6C549"
+      ],
+      "preview": "preview/45-Track.pdf",
+      "cover": "preview/45-Track.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/45-Track.pptx"
+    },
+    {
+      "id": "46",
+      "name": "复兴红金",
+      "slug": "EngineeringGold",
+      "file": "46-EngineeringGold.pptx",
+      "tags": [
+        "正式答辩",
+        "红金",
+        "建筑测绘"
+      ],
+      "design": "中央的弧形老虎窗、塔司干柱和两翼长窗取意复兴路校区工科讲堂，采用金线立面画法。",
+      "colors": [
+        "#B81B30",
+        "#381F25",
+        "#3D3238",
+        "#62545A",
+        "#C3A4AA",
+        "#916319",
+        "#FBF0E6",
+        "#851528",
+        "#F4D8A7"
+      ],
+      "preview": "preview/46-EngineeringGold.pdf",
+      "cover": "preview/46-EngineeringGold.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/46-EngineeringGold.pptx"
+    },
+    {
+      "id": "47",
+      "name": "思伊红笺",
+      "slug": "SiYiGold",
+      "file": "47-SiYiGold.pptx",
+      "tags": [
+        "正式答辩",
+        "设计汇报",
+        "调研分析",
+        "红金",
+        "信息检索"
+      ],
+      "design": "将思伊堂的山墙和连续窗格画在红色书笺下沿，长题名保留两行空间。",
+      "colors": [
+        "#AE202D",
+        "#4D2526",
+        "#513131",
+        "#6B524F",
+        "#D6B1A3",
+        "#9C641F",
+        "#F9EEE3",
+        "#821623",
+        "#F8D4A0"
+      ],
+      "preview": "preview/47-SiYiGold.pdf",
+      "cover": "preview/47-SiYiGold.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/47-SiYiGold.pptx"
+    },
+    {
+      "id": "48",
+      "name": "乐堂绛金",
+      "slug": "MusicGold",
+      "file": "48-MusicGold.pptx",
+      "tags": [
+        "正式答辩",
+        "课程展示",
+        "红金",
+        "物理实验"
+      ],
+      "design": "音乐堂的双坡屋顶、尖券长窗及正面台阶以侧面透视金线表达。",
+      "colors": [
+        "#9D1730",
+        "#39222A",
+        "#463139",
+        "#66535B",
+        "#C7AFAC",
+        "#A7731F",
+        "#FAEEE8",
+        "#72122B",
+        "#F7D799"
+      ],
+      "preview": "preview/48-MusicGold.pdf",
+      "cover": "preview/48-MusicGold.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/48-MusicGold.pptx"
+    },
+    {
+      "id": "49",
+      "name": "密氏金印",
+      "slug": "GateGold",
+      "file": "49-GateGold.pptx",
+      "tags": [
+        "正式答辩",
+        "校园活动",
+        "设计汇报",
+        "红金",
+        "文创设计"
+      ],
+      "design": "提取密氏校门的四座门柱与栅栏，使用校色、金线和对称构图。",
+      "colors": [
+        "#AE202D",
+        "#4D2526",
+        "#513131",
+        "#6B524F",
+        "#D6B1A3",
+        "#9C641F",
+        "#F9EEE3",
+        "#821623",
+        "#F8D4A0"
+      ],
+      "preview": "preview/49-GateGold.pdf",
+      "cover": "preview/49-GateGold.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/49-GateGold.pptx"
+    },
+    {
+      "id": "50",
+      "name": "沪江长卷",
+      "slug": "PanoramaGold",
+      "file": "50-PanoramaGold.pptx",
+      "tags": [
+        "正式答辩",
+        "校园活动",
+        "调研分析",
+        "红金",
+        "综合答辩"
+      ],
+      "design": "复兴路工科讲堂、格致堂、湛恩纪念图书馆、思晏堂和图文信息中心重组为跨校区长卷，位置与比例按构图调整。",
+      "colors": [
+        "#B81B30",
+        "#381F25",
+        "#3D3238",
+        "#62545A",
+        "#C3A4AA",
+        "#916319",
+        "#FBF0E6",
+        "#851528",
+        "#F4D8A7"
+      ],
+      "preview": "preview/50-PanoramaGold.pdf",
+      "cover": "preview/50-PanoramaGold.png",
+      "download": "https://raw.githubusercontent.com/hunqianmeng/USST-Defense-Templates/main/templates/50-PanoramaGold.pptx"
+    }
+  ]
+}
